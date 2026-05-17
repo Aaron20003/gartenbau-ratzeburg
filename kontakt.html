@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | Aaron's Gartenpflege Ratzeburg</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: { DEFAULT: '#114a31' },
+                        slate: { DEFAULT: '#2d3748' },
+                        gold: { DEFAULT: '#c5a059' },
+                        beige: '#f5f5f0'
+                    },
+                    fontFamily: { sans: ['Montserrat', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-slate bg-beige flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 h-20 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2">
+                <i class="fa-solid fa-leaf text-forest text-2xl"></i>
+                <span class="font-bold text-xl tracking-wider text-forest uppercase">Aaron's<span class="text-gold">.</span>Pflege</span>
+            </a>
+            <div class="hidden md:flex space-x-8 items-center font-medium">
+                <a href="index.html" class="hover:text-forest transition-colors">Start</a>
+                <a href="leistungen.html" class="hover:text-forest transition-colors">Leistungen</a>
+                <a href="ueber-uns.html" class="hover:text-forest transition-colors">Über mich</a>
+                <a href="kontakt.html" class="text-forest font-bold border-b-2 border-forest pb-1">Kontakt</a>
+            </div>
+            <div class="md:hidden text-forest text-2xl"><i class="fa-solid fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <main class="flex-grow">
+        <!-- Hero Section -->
+        <header class="relative pt-40 pb-32 flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=2000&auto=format&fit=crop" class="w-full h-full object-cover" alt="Garten Hintergrund">
+                <div class="absolute inset-0 bg-forest/80 mix-blend-multiply"></div>
+                <div class="absolute inset-0 bg-gradient-to-b from-transparent to-beige"></div>
+            </div>
+            <div class="relative z-10 text-center px-4 max-w-4xl mx-auto text-white mt-10">
+                <h2 class="text-sm font-bold text-gold tracking-widest uppercase mb-4">Ich bin für dich da</h2>
+                <h1 class="text-5xl md:text-6xl font-bold mb-6">Lass uns sprechen</h1>
+                <p class="text-xl text-gray-200 font-light leading-relaxed">
+                    Schreib mir unverbindlich über WhatsApp oder das Formular. Ich melde mich so schnell wie möglich bei dir zurück!
+                </p>
+            </div>
+        </header>
+
+        <!-- Info Cards Grid -->
+        <section class="py-12 -mt-24 relative z-20">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- WhatsApp Card -->
+                    <a href="https://wa.me/4917629873273" target="_blank" rel="noopener noreferrer" class="bg-white p-8 rounded-xl shadow-xl hover:-translate-y-2 transition-transform duration-300 text-center group border-b-4 border-transparent hover:border-green-500">
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                            <i class="fa-brands fa-whatsapp text-green-600 text-3xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-forest mb-2">WhatsApp</h3>
+                        <p class="text-slate-light mb-4">Der schnellste Weg zu mir.</p>
+                        <p class="font-medium text-forest">+49 176 29873273</p>
+                    </a>
+
+                    <!-- Email Card -->
+                    <a href="mailto:aaronjankowski@gmx.de" class="bg-white p-8 rounded-xl shadow-xl hover:-translate-y-2 transition-transform duration-300 text-center group border-b-4 border-transparent hover:border-gold">
+                        <div class="w-16 h-16 bg-gold/10 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-envelope text-gold text-3xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-forest mb-2">E-Mail</h3>
+                        <p class="text-slate-light mb-4">Für ausführliche Anfragen.</p>
+                        <p class="font-medium text-forest text-sm md:text-base">aaronjankowski@gmx.de</p>
+                    </a>
+
+                    <!-- Hours Card -->
+                    <div class="bg-white p-8 rounded-xl shadow-xl text-center border-b-4 border-transparent hover:border-forest transition-colors duration-300">
+                        <div class="w-16 h-16 bg-forest/10 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fa-solid fa-clock text-forest text-3xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-forest mb-2">Service-Zeiten</h3>
+                        <p class="text-slate-light mb-2">Mo - Fr: <span class="font-medium text-forest">14:00 - 18:00</span></p>
+                        <p class="text-slate-light">Samstag: <span class="font-medium text-forest">10:00 - 20:00</span></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Content Split: Form & Map -->
+        <section class="py-20 bg-beige">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                    
+                    <!-- Form Area -->
+                    <div>
+                        <div class="mb-10">
+                            <h2 class="text-sm font-bold text-gold tracking-widest uppercase mb-2">Direktnachricht</h2>
+                            <h3 class="text-4xl font-bold text-forest mb-4">Schreib mir eine E-Mail</h3>
+                            <p class="text-slate-light">Egal ob Rasenmähen, Unkraut zupfen oder Auto reinigen – lass mich wissen, wie ich helfen kann.</p>
+                        </div>
+                        
+                        <div class="bg-white p-10 rounded-xl shadow-lg border border-gray-100">
+                            <form action="https://formspree.io/f/mpqnabzq" method="POST" class="space-y-6">
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                    <div>
+                                        <label class="block text-sm font-bold text-forest mb-2">Dein Name</label>
+                                        <input type="text" name="name" required class="w-full bg-beige/50 border border-gray-200 rounded-md py-3 px-4 focus:bg-white focus:border-gold focus:ring-2 focus:ring-gold/20 outline-none transition-all" placeholder="Max Mustermann">
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-bold text-forest mb-2">E-Mail</label>
+                                        <input type="email" name="email" required class="w-full bg-beige/50 border border-gray-200 rounded-md py-3 px-4 focus:bg-white focus:border-gold focus:ring-2 focus:ring-gold/20 outline-none transition-all" placeholder="max@beispiel.de">
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-bold text-forest mb-2">Gewünschte Hilfe</label>
+                                    <select name="service" class="w-full bg-beige/50 border border-gray-200 rounded-md py-3 px-4 focus:bg-white focus:border-gold focus:ring-2 focus:ring-gold/20 outline-none transition-all text-slate-light">
+                                        <option>Gartenpflege allgemein</option>
+                                        <option>Rasenmähen</option>
+                                        <option>Unkraut jäten</option>
+                                        <option>Fensterreinigung</option>
+                                        <option>Autoinnenreinigung</option>
+                                        <option>Sonstiges</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-bold text-forest mb-2">Deine Nachricht</label>
+                                    <textarea name="message" required rows="5" class="w-full bg-beige/50 border border-gray-200 rounded-md py-3 px-4 focus:bg-white focus:border-gold focus:ring-2 focus:ring-gold/20 outline-none transition-all" placeholder="Hallo Aaron, ich bräuchte Hilfe bei..."></textarea>
+                                </div>
+                                <button type="submit" class="w-full bg-forest hover:bg-gold text-white font-bold py-4 px-8 rounded-md transition-colors shadow-md hover:shadow-lg flex justify-center items-center gap-3">
+                                    <i class="fa-solid fa-paper-plane"></i> Nachricht senden
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Map Area -->
+                    <div class="flex flex-col h-full">
+                        <div class="mb-10">
+                            <h2 class="text-sm font-bold text-gold tracking-widest uppercase mb-2">Mein Einsatzgebiet</h2>
+                            <h3 class="text-4xl font-bold text-forest mb-4">Ratzeburg + 20km</h3>
+                            <p class="text-slate-light">Da ich oft mit dem Rad unterwegs bin, beschränke ich mich auf Ratzeburg und die umliegenden Dörfer (ca. 20km Umkreis).</p>
+                        </div>
+                        
+                        <div class="flex-grow bg-white p-4 rounded-xl shadow-lg border border-gray-100 min-h-[400px] relative">
+                            <!-- Safe and perfectly centered Google Map for Ratzeburg -->
+                            <div class="w-full h-full rounded-lg overflow-hidden relative">
+                                <iframe width="100%" height="100%" frameborder="0" scrolling="no" marginheight="0" marginwidth="0" src="https://maps.google.com/maps?q=Ratzeburg,+Germany&hl=de&z=10&output=embed"></iframe>
+                                <!-- Radius Overlay -->
+                                <div class="absolute inset-0 pointer-events-none flex items-center justify-center">
+                                    <div class="w-48 h-48 sm:w-64 sm:h-64 rounded-full border-[3px] border-gold bg-gold/20 shadow-[0_0_0_9999px_rgba(17,74,49,0.35)] backdrop-blur-[1px]"></div>
+                                </div>
+                                <div class="absolute top-4 right-4 bg-white px-4 py-2 rounded-full shadow-md text-sm font-bold text-forest flex items-center gap-2">
+                                    <div class="w-3 h-3 rounded-full bg-gold animate-pulse"></div>
+                                    20km Radius
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="py-24 bg-white border-t border-gray-100">
+            <div class="max-w-4xl mx-auto px-4">
+                <div class="text-center mb-16">
+                    <h2 class="text-sm font-bold text-gold tracking-widest uppercase mb-2">Gut zu wissen</h2>
+                    <h3 class="text-3xl font-bold text-forest">Häufige Fragen</h3>
+                </div>
+                
+                <div class="space-y-6">
+                    <div class="bg-beige rounded-lg p-6 shadow-sm border-l-4 border-forest">
+                        <h4 class="font-bold text-lg text-slate mb-2">Bringst du eigenes Werkzeug mit?</h4>
+                        <p class="text-slate-light">Für die Gartenarbeit nutze ich gerne eure Geräte (wie Rasenmäher oder Harken), da ich diese schlecht auf dem Fahrrad transportieren kann. Putzzeug für Fenster oder das Auto bringe ich auf Wunsch gerne selbst mit!</p>
+                    </div>
+                    
+                    <div class="bg-beige rounded-lg p-6 shadow-sm border-l-4 border-gold">
+                        <h4 class="font-bold text-lg text-slate mb-2">Was passiert bei schlechtem Wetter?</h4>
+                        <p class="text-slate-light">Wenn wir Rasenmähen vereinbart haben und es gießt in Strömen, melde ich mich rechtzeitig per WhatsApp bei dir, und wir suchen uns einfach einen neuen, sonnigen Termin aus.</p>
+                    </div>
+
+                    <div class="bg-beige rounded-lg p-6 shadow-sm border-l-4 border-forest">
+                        <h4 class="font-bold text-lg text-slate mb-2">Wie können wir bezahlen?</h4>
+                        <p class="text-slate-light">Ganz unkompliziert bar nach getaner Arbeit. Da ich mir nur etwas Taschengeld dazuverdiene, läuft das als private Nachbarschaftshilfe.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Comprehensive Footer -->
+    <footer class="bg-slate pt-16 pb-8 text-white border-t-4 border-gold mt-auto">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-12 mb-12">
+                <!-- Brand Info -->
+                <div class="lg:col-span-1">
+                    <div class="flex items-center gap-2 mb-6">
+                        <i class="fa-solid fa-leaf text-gold text-2xl"></i>
+                        <span class="font-bold text-xl tracking-wider text-white uppercase">Aaron's<span class="text-gold">.</span>Pflege</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Motivierte und zuverlässige Hilfe für Garten, Haus und Auto. Ich packe gerne an, um mein Taschengeld aufzubessern und Nachbarn in Ratzeburg zu unterstützen.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="https://wa.me/4917629873273" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-forest flex items-center justify-center hover:bg-gold transition-colors"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://instagram.com/aaronjanko" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-forest flex items-center justify-center hover:bg-gold transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b border-gray-700 pb-2">Seiten</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-gold transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Startseite</a></li>
+                        <li><a href="leistungen.html" class="text-gray-400 hover:text-gold transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Meine Leistungen</a></li>
+                        <li><a href="ueber-uns.html" class="text-gray-400 hover:text-gold transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Über mich</a></li>
+                        <li><a href="kontakt.html" class="text-gray-400 hover:text-gold transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Kontakt</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services Links -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b border-gray-700 pb-2">Leistungen</h4>
+                    <ul class="space-y-3">
+                        <li><a href="leistungen.html" class="text-gray-400 hover:text-gold transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Gartenpflege</a></li>
+                        <li><a href="leistungen.html" class="text-gray-400 hover:text-gold transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Rasenmähen</a></li>
+                        <li><a href="leistungen.html" class="text-gray-400 hover:text-gold transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Fensterreinigung</a></li>
+                        <li><a href="leistungen.html" class="text-gray-400 hover:text-gold transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Autoinnenreinigung</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b border-gray-700 pb-2">Kontakt</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot mt-1 text-gold"></i>
+                            <span class="text-gray-400 text-sm">23909 Ratzeburg<br>Herzogtum Lauenburg</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-gold"></i>
+                            <a href="mailto:aaronjankowski@gmx.de" class="text-gray-400 hover:text-gold transition-colors text-sm">aaronjankowski@gmx.de</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Copyright Line -->
+            <div class="border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
+                <p>&copy; 2026 Aaron's Gartenpflege. Alle Rechte vorbehalten. (Privates Angebot)</p>
+                <div class="mt-4 md:mt-0 space-x-4">
+                    <a href="#" class="hover:text-gold transition-colors">Impressum</a>
+                    <a href="#" class="hover:text-gold transition-colors">Datenschutz</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

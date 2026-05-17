@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Über mich | Aaron's Gartenpflege Ratzeburg</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        forest: { DEFAULT: '#114a31' },
+                        slate: { DEFAULT: '#2d3748' },
+                        gold: { DEFAULT: '#c5a059' },
+                        beige: '#f5f5f0'
+                    },
+                    fontFamily: { sans: ['Montserrat', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans text-slate bg-beige flex flex-col min-h-screen">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 h-20 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2">
+                <i class="fa-solid fa-leaf text-forest text-2xl"></i>
+                <span class="font-bold text-xl tracking-wider text-forest uppercase">Aaron's<span class="text-gold">.</span>Pflege</span>
+            </a>
+            <div class="hidden md:flex space-x-8 items-center font-medium">
+                <a href="index.html" class="hover:text-forest transition-colors">Start</a>
+                <a href="leistungen.html" class="hover:text-forest transition-colors">Leistungen</a>
+                <a href="ueber-uns.html" class="text-forest font-bold border-b-2 border-forest pb-1">Über mich</a>
+                <a href="kontakt.html" class="hover:text-forest transition-colors">Kontakt</a>
+            </div>
+            <div class="md:hidden text-forest text-2xl"><i class="fa-solid fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <main class="flex-grow">
+        <section class="pt-40 pb-24">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                    <div class="rounded-sm overflow-hidden shadow-2xl relative group bg-white flex items-center justify-center min-h-[400px]">
+                        <!-- Fixed image path -->
+                        <img src="teen_portrait.png" alt="Aaron" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-700 fallback-img">
+                        <div class="absolute inset-0 bg-gold/10 mix-blend-multiply pointer-events-none"></div>
+                    </div>
+                    <div>
+                        <h2 class="text-sm font-bold text-gold tracking-widest uppercase mb-2">Wer ich bin</h2>
+                        <h1 class="text-4xl font-bold text-forest mb-6">Hallo! Ich bin Aaron, 15 Jahre alt.</h1>
+                        <p class="text-slate-light mb-6 leading-relaxed">
+                            Ich wohne hier in Ratzeburg, gehe zur Schule und habe beschlossen, meine freie Zeit sinnvoll zu nutzen. Statt nur vor dem Bildschirm zu sitzen, packe ich lieber draußen an, bewege mich und helfe Menschen in meiner Nachbarschaft.
+                        </p>
+                        <p class="text-slate-light mb-8 leading-relaxed">
+                            Mit der Gartenpflege, dem Fensterputzen und der Autoreinigung möchte ich mir etwas Taschengeld dazuverdienen. Dabei ist mir eins besonders wichtig: Wenn ich etwas mache, dann mache ich es richtig und gründlich!
+                        </p>
+                        <div class="grid grid-cols-2 gap-8 mb-12">
+                            <div>
+                                <div class="text-3xl font-bold text-forest mb-1">100%</div>
+                                <div class="text-xs text-gray-500 uppercase tracking-widest">Motivation</div>
+                            </div>
+                            <div>
+                                <div class="text-3xl font-bold text-forest mb-1">Direkt</div>
+                                <div class="text-xs text-gray-500 uppercase tracking-widest">aus Ratzeburg</div>
+                            </div>
+                        </div>
+
+                        <div class="bg-white p-8 border-l-4 border-gold shadow-sm">
+                            <h3 class="font-bold text-forest mb-4">Mein Versprechen an Sie</h3>
+                            <p class="text-slate-light text-sm leading-relaxed italic">
+                                "Ich bin vielleicht kein großes Unternehmen mit Lieferwagen und Büroteam, aber dafür bin ich ehrlich, fleißig, pünktlich und arbeite gewissenhaft. Wenn Sie mir eine Chance geben, werde ich Sie nicht enttäuschen!"
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- More personal elements: Hobbies & Why I do this -->
+        <section class="py-16 bg-white overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h2 class="text-sm font-bold text-gold tracking-widest uppercase mb-2">Hinter den Kulissen</h2>
+                        <h3 class="text-3xl font-bold text-forest mb-6">Warum ich das mache</h3>
+                        <p class="text-slate-light mb-6 leading-relaxed">
+                            Es gibt gleich mehrere Gründe, warum ich mich für diese Art der Nachbarschaftshilfe entschieden habe:
+                        </p>
+                        <ul class="space-y-4 mb-8">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-heart text-gold mt-1 w-6"></i>
+                                <span class="text-slate-light">Ich helfe wahnsinnig gerne Menschen, die diese anstrengenden körperlichen Arbeiten vielleicht nicht mehr selbst erledigen können.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-smile text-gold mt-1 w-6"></i>
+                                <span class="text-slate-light">Mir macht die praktische Arbeit im Garten oder am Auto einfach großen Spaß.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-wallet text-gold mt-1 w-6"></i>
+                                <span class="text-slate-light">Natürlich möchte ich mir als 15-Jähriger so auch mein eigenes Taschengeld ehrlich dazuverdienen.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-sun text-gold mt-1 w-6"></i>
+                                <span class="text-slate-light">Es ist der perfekte Ausgleich zur Schule: Ich komme an die frische Luft und bewege mich, anstatt nur drinnen zu sitzen.</span>
+                            </li>
+                        </ul>
+                        <ul class="space-y-4">
+                            <li class="flex items-center gap-3">
+                                <i class="fa-solid fa-bicycle text-gold text-xl w-8"></i>
+                                <span class="font-medium text-forest">Immer mobil mit dem Fahrrad</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <i class="fa-solid fa-futbol text-gold text-xl w-8"></i>
+                                <span class="font-medium text-forest">Teamgeist und Energie</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <img src="https://images.unsplash.com/photo-1511994298241-608e28f14fde?q=80&w=600&auto=format&fit=crop" class="w-full h-48 md:h-64 object-cover rounded-sm shadow-md" alt="Fahrrad">
+                        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=600&auto=format&fit=crop" class="w-full h-48 md:h-64 object-cover rounded-sm shadow-md" alt="Sport draußen">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery / Visuals -->
+        <section class="py-24 bg-beige overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 text-center">
+                <h2 class="text-sm font-bold text-gold tracking-widest uppercase mb-2">Eindrücke</h2>
+                <h3 class="text-3xl font-bold text-forest mb-12">Arbeit an der frischen Luft</h3>
+                <div class="flex flex-col md:flex-row gap-4 justify-center">
+                    <img src="https://images.unsplash.com/photo-1592424001742-88f117a23363?q=80&w=600&auto=format&fit=crop" class="w-full md:w-1/3 h-64 object-cover rounded-sm shadow-md" alt="Garten">
+                    <img src="https://images.unsplash.com/photo-1558904541-efa843a96f09?q=80&w=600&auto=format&fit=crop" class="w-full md:w-1/3 h-64 object-cover rounded-sm shadow-md" alt="Pflanzen">
+                    <img src="https://images.unsplash.com/photo-1622322384784-984e7240c11f?q=80&w=600&auto=format&fit=crop" class="w-full md:w-1/3 h-64 object-cover rounded-sm shadow-md" alt="Wiese">
+                </div>
+            </div>
+        </section>
+
+        <!-- Values -->
+        <section class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4">
+                <div class="text-center mb-16">
+                    <h2 class="text-sm font-bold text-gold tracking-widest uppercase mb-2">Worauf es ankommt</h2>
+                    <h3 class="text-3xl font-bold text-forest">Meine Grundsätze</h3>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-12 text-center">
+                    <div>
+                        <div class="w-16 h-16 bg-beige rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm border border-gold/20">
+                            <i class="fa-solid fa-clock text-gold text-2xl"></i>
+                        </div>
+                        <h4 class="font-bold text-forest mb-2">Pünktlichkeit</h4>
+                        <p class="text-slate-light text-sm">Ich komme wie vereinbart und halte mich an unsere Absprachen.</p>
+                    </div>
+                    <div>
+                        <div class="w-16 h-16 bg-beige rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm border border-gold/20">
+                            <i class="fa-solid fa-face-smile text-gold text-2xl"></i>
+                        </div>
+                        <h4 class="font-bold text-forest mb-2">Freundlichkeit</h4>
+                        <p class="text-slate-light text-sm">Ein netter Umgangston und ein Lächeln sind für mich selbstverständlich.</p>
+                    </div>
+                    <div>
+                        <div class="w-16 h-16 bg-beige rounded-full flex items-center justify-center mx-auto mb-6 shadow-sm border border-gold/20">
+                            <i class="fa-solid fa-broom text-gold text-2xl"></i>
+                        </div>
+                        <h4 class="font-bold text-forest mb-2">Gründlichkeit</h4>
+                        <p class="text-slate-light text-sm">Ich arbeite sauber und räume nach getaner Arbeit alles ordentlich auf.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="py-20 bg-forest text-center text-white relative">
+            <div class="absolute inset-0 opacity-10">
+                <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=2000&auto=format&fit=crop" class="w-full h-full object-cover">
+            </div>
+            <div class="relative z-10">
+                <h3 class="text-3xl font-bold mb-6">Möchten Sie mich unterstützen?</h3>
+                <p class="text-gray-300 max-w-2xl mx-auto mb-8">Ich freue mich über jede Nachricht aus der Nachbarschaft und über jeden Auftrag, den ich für Sie erledigen darf.</p>
+                <a href="kontakt.html" class="inline-block bg-gold hover:bg-white hover:text-forest text-white px-8 py-4 rounded-sm font-bold transition-colors shadow-xl">Nachricht schreiben</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Comprehensive Footer -->
+    <footer class="bg-slate pt-16 pb-8 text-white border-t-4 border-gold mt-auto">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-12 mb-12">
+                <!-- Brand Info -->
+                <div class="lg:col-span-1">
+                    <div class="flex items-center gap-2 mb-6">
+                        <i class="fa-solid fa-leaf text-gold text-2xl"></i>
+                        <span class="font-bold text-xl tracking-wider text-white uppercase">Aaron's<span class="text-gold">.</span>Pflege</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Motivierte und zuverlässige Hilfe für Garten, Haus und Auto. Ich packe gerne an, um mein Taschengeld aufzubessern und Nachbarn in Ratzeburg zu unterstützen.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="https://wa.me/4917629873273" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-forest flex items-center justify-center hover:bg-gold transition-colors"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://instagram.com/aaronjanko" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-forest flex items-center justify-center hover:bg-gold transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b border-gray-700 pb-2">Seiten</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="text-gray-400 hover:text-gold transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Startseite</a></li>
+                        <li><a href="leistungen.html" class="text-gray-400 hover:text-gold transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Meine Leistungen</a></li>
+                        <li><a href="ueber-uns.html" class="text-gray-400 hover:text-gold transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Über mich</a></li>
+                        <li><a href="kontakt.html" class="text-gray-400 hover:text-gold transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Kontakt</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services Links -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b border-gray-700 pb-2">Leistungen</h4>
+                    <ul class="space-y-3">
+                        <li><a href="leistungen.html" class="text-gray-400 hover:text-gold transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Gartenpflege</a></li>
+                        <li><a href="leistungen.html" class="text-gray-400 hover:text-gold transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Rasenmähen</a></li>
+                        <li><a href="leistungen.html" class="text-gray-400 hover:text-gold transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Fensterreinigung</a></li>
+                        <li><a href="leistungen.html" class="text-gray-400 hover:text-gold transition-colors flex items-center gap-2"><i class="fa-solid fa-angle-right text-xs"></i> Autoinnenreinigung</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b border-gray-700 pb-2">Kontakt</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot mt-1 text-gold"></i>
+                            <span class="text-gray-400 text-sm">23909 Ratzeburg<br>Herzogtum Lauenburg</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope text-gold"></i>
+                            <a href="mailto:aaronjankowski@gmx.de" class="text-gray-400 hover:text-gold transition-colors text-sm">aaronjankowski@gmx.de</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Copyright Line -->
+            <div class="border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500">
+                <p>&copy; 2026 Aaron's Gartenpflege. Alle Rechte vorbehalten. (Privates Angebot)</p>
+                <div class="mt-4 md:mt-0 space-x-4">
+                    <a href="#" class="hover:text-gold transition-colors">Impressum</a>
+                    <a href="#" class="hover:text-gold transition-colors">Datenschutz</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
